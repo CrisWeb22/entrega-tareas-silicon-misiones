@@ -1,12 +1,20 @@
 // ===== PARTE A: array de valores simples =====
 console.log("--- PARTE A ---");
 
-let categorias = ["acción", "comedia", "terror", "drama"];
+let categorias = ["rojo", "azul", "verde", "amarillo"];
 
 // Pendiente: mostrar el array completo y su cantidad de elementos
+console.log(categorias);
+console.log("Cantidad de categorias: ", categorias.length);
 // Pendiente: mostrar el primer elemento y el último (a partir de .length)
+console.log("Primera categoria: ", categorias[0]);
+console.log("Última categoria:", categorias[categorias.length - 1]);
 // Pendiente: incorporar un elemento con .push()
+categorias.push("violeta");
+console.log("Cantidad de categorias: ", categorias.length);
 // Pendiente: eliminar el último con .pop() y guardar el valor devuelto
+let categoriaEliminada = categorias.pop();
+console.log("Categoria eliminada:", categoriaEliminada);
 
 // ===== PARTE B: objeto =====
 console.log("--- PARTE B ---");
