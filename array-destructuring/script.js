@@ -20,15 +20,20 @@ console.log("Categoria eliminada:", categoriaEliminada);
 console.log("--- PARTE B ---");
 
 let usuario = {
-  nombre: "",
-  edad: 0,
-  ciudad: "",
-  temaFavorito: ""
+  nombre: "Antonio",
+  edad: 22,
+  ciudad: "Posadas",
+  temaFavorito: "colores"
 };
 
 // Pendiente: construir y mostrar una frase con las propiedades del objeto
+console.log("Nombre: " + usuario.nombre + " - Edad: " + usuario.edad + " - Ciudad: " + usuario.ciudad + " - Tema favorito: " + usuario.temaFavorito);
 // Pendiente: modificar una propiedad existente
+usuario.edad = 25;
+console.log("Edad actualizada: ", usuario.edad);
 // Pendiente: incorporar una propiedad nueva
+usuario.profesion = "Artista plastico";
+console.log(usuario);
 
 // ===== PARTE C: array de objetos =====
 console.log("--- PARTE C ---");
