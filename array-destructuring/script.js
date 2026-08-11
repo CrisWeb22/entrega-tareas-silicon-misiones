@@ -39,14 +39,52 @@ console.log(usuario);
 console.log("--- PARTE C ---");
 
 let catalogo = [
-  { titulo: "", categoria: "", puntaje: 0, visto: false }
-  // Completar hasta alcanzar un mínimo de cuatro elementos
+  { 
+    titulo: "Rojo carmesí", 
+    categoria: "Calido", 
+    puntaje: 9, 
+    visto: true
+  },
+  { 
+    titulo: "Azul cobalto", 
+    categoria: "Frío", 
+    puntaje: 8, 
+    visto: false
+  },
+  { 
+    titulo: "Verde esmeralda", 
+    categoria: "Frío", 
+    puntaje: 7, 
+    visto: true
+  },
+  { 
+    titulo: "Amarillo mostaza", 
+    categoria: "Calido", 
+    puntaje: 6, 
+    visto: false
+  }
 ];
 
 // Pendiente: acceso por índice
+console.log("Primer título: ", catalogo[0].titulo);
+console.log("Puntaje del tercer elemento: ", catalogo[2].puntaje);
+
 // Pendiente: línea descriptiva del segundo elemento
+let estado = catalogo[1].visto ? "visto" : "pendiente";
+console.log(`${catalogo[1].titulo} - ${catalogo[1].categoria} - ${catalogo[1].puntaje}/10 - ${estado}`);
+
 // Pendiente: modificar un puntaje
+catalogo[3].puntaje = 5;
+console.log("Puntaje actualizado:", catalogo[3].puntaje);
+
 // Pendiente: incorporar un quinto elemento con .push()
+catalogo.push({
+  titulo: "Morado púrpura", 
+    categoria: "Fr'io", 
+    puntaje: 10, 
+    visto: true
+});
+console.log("Cantidad total de elementos del catálogo: ", catalogo.length);
 
 // ===== PARTE D: destructuring =====
 console.log("--- PARTE D ---");
