@@ -90,5 +90,33 @@ console.log("Cantidad total de elementos del catálogo: ", catalogo.length);
 console.log("--- PARTE D ---");
 
 // Pendiente: destructuring de objeto sobre catalogo[0]
+let {titulo, categoria, puntaje, visto} = catalogo[0];
+let observada = visto ? "visto" : "pendiente";
+console.log(`${titulo} - ${categoria} - ${puntaje}/10 - ${observada}`);
+
 // Pendiente: destructuring de objeto sobre usuario
+let {nombre, ciudad} = usuario;
+console.log(`Nombre: ${nombre} - Ciudad: ${ciudad}`);
+
 // Pendiente: destructuring de array para primero y segundo
+let [primero, segundo] = catalogo;
+console.log("Primero:", primero.titulo);
+console.log("Segundo:", segundo.titulo);
+
+// ===== PARTE E: complementaria (opcional) =====
+console.log("--- PARTE E ---");
+
+// Tarea 18:
+let { titulo: tituloDestacado } = catalogo[2];
+console.log("Título destacado:", tituloDestacado);
+
+// Tarea 19:
+let { profesion = "sin datos" } = usuario;
+console.log("Profesión:", profesion);
+
+// Tarea 20:
+let a = 10;
+let b = 20;
+console.log("Antes del intercambio - a:", a, "b:", b);
+[a, b] = [b, a];
+console.log("Después del intercambio - a:", a, "b:", b);
